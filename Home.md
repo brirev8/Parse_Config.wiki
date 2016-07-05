@@ -14,8 +14,7 @@
 
 > $config['mysql.password'] = 'password';
 
-* Create the database "parse_config".
-* Run the sql dump script inside the project root.
+* Run the sql dump script located inside the project root in your local environment.
 
 ### How to Run:
 
