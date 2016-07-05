@@ -4,7 +4,7 @@
 > Allows a consumer to parse a simple configuration file in the form: "key = value".
 
 ### Set Up:
-Config.php in the root of the project will allow you to modify your specific environment variables. Including:
+* Config.php in the root of the project will allow you to modify your specific environment variables. Including:
 
 > $config['mysql.host'] = 'your_host';
 
@@ -13,6 +13,9 @@ Config.php in the root of the project will allow you to modify your specific env
 > $config['mysql.username'] = 'username';
 
 > $config['mysql.password'] = 'password';
+
+* Create the database "parse_config".
+* Run the sql dump script inside the project root.
 
 ### How to Run:
 
